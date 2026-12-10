@@ -1,0 +1,4 @@
+item,coefficient_per_level,p,sample
+separate-control coefficient: company_size_level,4677.315481161732,6.843384679630722e-10,"61,612 rows, 105 blocks"
+separate-control coefficient: experience_level,34997.90471955996,1.507400662684469e-34,"41,835 rows, 105 blocks"
+separate-control coefficient: job_education_level,21260.764494978463,1.3289965387176046e-22,"40,537 rows, 105 blocks"

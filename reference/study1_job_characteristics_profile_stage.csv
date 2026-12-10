@@ -1,0 +1,151 @@
+measure,stage,profile,estimate,n_blocks
+company_size_level,0.Setup,FT,3.965134603099,104
+company_size_level,0.Setup,MT,3.985729391171674,105
+company_size_level,0.Setup,FH,3.960975774419079,104
+company_size_level,0.Setup,MH,3.9615084326578134,104
+company_size_level,0.Setup,FB,3.978131070364595,105
+company_size_level,0.Setup,MB,4.003066365716327,104
+company_size_level,1.1 After Submit,FT,3.8141099757287287,105
+company_size_level,1.1 After Submit,MT,3.8286036852887806,105
+company_size_level,1.1 After Submit,FH,3.78893452649534,105
+company_size_level,1.1 After Submit,MH,3.737839155864366,105
+company_size_level,1.1 After Submit,FB,3.83317642155214,105
+company_size_level,1.1 After Submit,MB,3.842191690605003,105
+company_size_level,1.Submit,FT,3.9405553167572185,105
+company_size_level,1.Submit,MT,3.961346746034937,105
+company_size_level,1.Submit,FH,4.021754609339749,105
+company_size_level,1.Submit,MH,3.930427860671115,105
+company_size_level,1.Submit,FB,3.9874192069172167,105
+company_size_level,1.Submit,MB,3.990714684597922,105
+company_size_level,2.1 After Submit,FT,3.7660282658075626,101
+company_size_level,2.1 After Submit,MT,3.761303607661284,102
+company_size_level,2.1 After Submit,FH,3.773528217020978,102
+company_size_level,2.1 After Submit,MH,3.718622788746628,102
+company_size_level,2.1 After Submit,FB,3.774518397830408,102
+company_size_level,2.1 After Submit,MB,3.770683931893316,103
+company_size_level,2.Submit,FT,3.841871372685172,105
+company_size_level,2.Submit,MT,3.835818676752998,105
+company_size_level,2.Submit,FH,3.8421278525723457,105
+company_size_level,2.Submit,MH,3.751830406272026,105
+company_size_level,2.Submit,FB,3.853961190004976,105
+company_size_level,2.Submit,MB,3.8212316463002,105
+large_company,0.Setup,FT,0.3232689223401297,104
+large_company,0.Setup,MT,0.3337999000769898,105
+large_company,0.Setup,FH,0.3198536746621112,104
+large_company,0.Setup,MH,0.3249867054385243,104
+large_company,0.Setup,FB,0.3326495248653585,105
+large_company,0.Setup,MB,0.3417599143847208,104
+large_company,1.1 After Submit,FT,0.3019576879130174,105
+large_company,1.1 After Submit,MT,0.3027296946668906,105
+large_company,1.1 After Submit,FH,0.2996074623363433,105
+large_company,1.1 After Submit,MH,0.2811539437678314,105
+large_company,1.1 After Submit,FB,0.3042579222013101,105
+large_company,1.1 After Submit,MB,0.3104325908991986,105
+large_company,1.Submit,FT,0.3309386923296697,105
+large_company,1.Submit,MT,0.3348606811145511,105
+large_company,1.Submit,FH,0.3466053449556324,105
+large_company,1.Submit,MH,0.3345219969965657,105
+large_company,1.Submit,FB,0.3425489095159595,105
+large_company,1.Submit,MB,0.3391797080341972,105
+large_company,2.1 After Submit,FT,0.2997522574017685,101
+large_company,2.1 After Submit,MT,0.3004623859113023,102
+large_company,2.1 After Submit,FH,0.3032864462897699,102
+large_company,2.1 After Submit,MH,0.2929199806328289,102
+large_company,2.1 After Submit,FB,0.3015638384696844,102
+large_company,2.1 After Submit,MB,0.3050451478496355,103
+large_company,2.Submit,FT,0.3155083942136131,105
+large_company,2.Submit,MT,0.3076681485991526,105
+large_company,2.Submit,FH,0.3118032660248493,105
+large_company,2.Submit,MH,0.2946796198543213,105
+large_company,2.Submit,FB,0.3237715490236498,105
+large_company,2.Submit,MB,0.3149931136729014,105
+experience_level,0.Setup,FT,1.4941334274088354,104
+experience_level,0.Setup,MT,1.4872300336320683,105
+experience_level,0.Setup,FH,1.4667457098433967,104
+experience_level,0.Setup,MH,1.4652996488094876,104
+experience_level,0.Setup,FB,1.486179854635184,105
+experience_level,0.Setup,MB,1.4790483808516377,104
+experience_level,1.1 After Submit,FT,1.4594853278488835,105
+experience_level,1.1 After Submit,MT,1.5007175807574713,104
+experience_level,1.1 After Submit,FH,1.48463558004669,104
+experience_level,1.1 After Submit,MH,1.4690583439035452,105
+experience_level,1.1 After Submit,FB,1.430124190926933,105
+experience_level,1.1 After Submit,MB,1.4667001347629387,105
+experience_level,1.Submit,FT,1.46617051850798,105
+experience_level,1.Submit,MT,1.479216610498123,105
+experience_level,1.Submit,FH,1.482689651331845,105
+experience_level,1.Submit,MH,1.4991633586373403,104
+experience_level,1.Submit,FB,1.506793929283978,105
+experience_level,1.Submit,MB,1.512546090370062,105
+experience_level,2.1 After Submit,FT,1.4611053384962898,101
+experience_level,2.1 After Submit,MT,1.5332551686073357,102
+experience_level,2.1 After Submit,FH,1.477548328268679,101
+experience_level,2.1 After Submit,MH,1.5008416110640206,102
+experience_level,2.1 After Submit,FB,1.4806594172738774,102
+experience_level,2.1 After Submit,MB,1.5033871813659303,103
+experience_level,2.Submit,FT,1.429315790439187,105
+experience_level,2.Submit,MT,1.4287444457192355,105
+experience_level,2.Submit,FH,1.453053412507194,105
+experience_level,2.Submit,MH,1.4145854300089151,105
+experience_level,2.Submit,FB,1.4299654819601746,105
+experience_level,2.Submit,MB,1.425835753759239,105
+senior_requirement,0.Setup,FT,0.0929551637253619,104
+senior_requirement,0.Setup,MT,0.0909449779175564,105
+senior_requirement,0.Setup,FH,0.0903965105076976,104
+senior_requirement,0.Setup,MH,0.0820056205668851,104
+senior_requirement,0.Setup,FB,0.0947563076267189,105
+senior_requirement,0.Setup,MB,0.0904365949733894,104
+senior_requirement,1.1 After Submit,FT,0.0964839508780242,105
+senior_requirement,1.1 After Submit,MT,0.1114909344115702,104
+senior_requirement,1.1 After Submit,FH,0.1073140535918131,104
+senior_requirement,1.1 After Submit,MH,0.1039497790282841,105
+senior_requirement,1.1 After Submit,FB,0.0863803917264775,105
+senior_requirement,1.1 After Submit,MB,0.1005683325143741,105
+senior_requirement,1.Submit,FT,0.0836667574648556,105
+senior_requirement,1.Submit,MT,0.084329058904468,105
+senior_requirement,1.Submit,FH,0.0860914821905533,105
+senior_requirement,1.Submit,MH,0.0913743097734077,104
+senior_requirement,1.Submit,FB,0.0909171135022528,105
+senior_requirement,1.Submit,MB,0.0907255654071222,105
+senior_requirement,2.1 After Submit,FT,0.1037247732275013,101
+senior_requirement,2.1 After Submit,MT,0.1054216033853167,102
+senior_requirement,2.1 After Submit,FH,0.1140056180625717,101
+senior_requirement,2.1 After Submit,MH,0.1022125058127152,102
+senior_requirement,2.1 After Submit,FB,0.1085064115602724,102
+senior_requirement,2.1 After Submit,MB,0.1174951277343895,103
+senior_requirement,2.Submit,FT,0.070664937958171,105
+senior_requirement,2.Submit,MT,0.0748524974133112,105
+senior_requirement,2.Submit,FH,0.0815579910449437,105
+senior_requirement,2.Submit,MH,0.0684837208919473,105
+senior_requirement,2.Submit,FB,0.0833855144724229,105
+senior_requirement,2.Submit,MB,0.0813494926453794,105
+job_education_level,0.Setup,FT,3.5496402333889683,104
+job_education_level,0.Setup,MT,3.5511741959287293,105
+job_education_level,0.Setup,FH,3.557318239143897,104
+job_education_level,0.Setup,MH,3.5372640924639915,104
+job_education_level,0.Setup,FB,3.5597873631111137,105
+job_education_level,0.Setup,MB,3.527300541487699,104
+job_education_level,1.1 After Submit,FT,3.4986465083722935,105
+job_education_level,1.1 After Submit,MT,3.515522014989522,104
+job_education_level,1.1 After Submit,FH,3.4933465749258943,104
+job_education_level,1.1 After Submit,MH,3.472369906699849,105
+job_education_level,1.1 After Submit,FB,3.5001892814132973,105
+job_education_level,1.1 After Submit,MB,3.4815102614063256,105
+job_education_level,1.Submit,FT,3.545616722254272,105
+job_education_level,1.Submit,MT,3.5449430149109493,105
+job_education_level,1.Submit,FH,3.5554205928885274,105
+job_education_level,1.Submit,MH,3.535109303717901,104
+job_education_level,1.Submit,FB,3.5261825765352963,105
+job_education_level,1.Submit,MB,3.5363853255284035,105
+job_education_level,2.1 After Submit,FT,3.4742758120362613,100
+job_education_level,2.1 After Submit,MT,3.497028597005832,102
+job_education_level,2.1 After Submit,FH,3.5029254088951234,101
+job_education_level,2.1 After Submit,MH,3.4881766975158435,102
+job_education_level,2.1 After Submit,FB,3.5195411753506822,102
+job_education_level,2.1 After Submit,MB,3.474771717673518,103
+job_education_level,2.Submit,FT,3.5141250167101563,105
+job_education_level,2.Submit,MT,3.52229704424198,105
+job_education_level,2.Submit,FH,3.515524876330936,105
+job_education_level,2.Submit,MH,3.497470766534234,105
+job_education_level,2.Submit,FB,3.5101541376784633,105
+job_education_level,2.Submit,MB,3.49930895324637,105

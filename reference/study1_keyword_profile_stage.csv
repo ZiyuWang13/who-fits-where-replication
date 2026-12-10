@@ -1,0 +1,151 @@
+measure,stage,profile,estimate,n_blocks
+hardwork_any_hit,0.Setup,FT,0.3881880024737167,105
+hardwork_any_hit,0.Setup,MT,0.365079365079365,105
+hardwork_any_hit,0.Setup,FH,0.3831993403421975,105
+hardwork_any_hit,0.Setup,MH,0.3694351680065966,105
+hardwork_any_hit,0.Setup,FB,0.3828406514120799,105
+hardwork_any_hit,0.Setup,MB,0.3800247371675943,105
+hardwork_any_hit,1.1 After Submit,FT,0.3623665223665223,105
+hardwork_any_hit,1.1 After Submit,MT,0.3749921507064364,105
+hardwork_any_hit,1.1 After Submit,FH,0.3549680478251907,105
+hardwork_any_hit,1.1 After Submit,MH,0.3450424178995607,105
+hardwork_any_hit,1.1 After Submit,FB,0.3719439290867862,105
+hardwork_any_hit,1.1 After Submit,MB,0.3642352092352092,105
+hardwork_any_hit,1.Submit,FT,0.3624469181612039,105
+hardwork_any_hit,1.Submit,MT,0.3533906194056569,105
+hardwork_any_hit,1.Submit,FH,0.3752360338074624,105
+hardwork_any_hit,1.Submit,MH,0.3679076479076478,105
+hardwork_any_hit,1.Submit,FB,0.3562110904968047,105
+hardwork_any_hit,1.Submit,MB,0.3610183467326324,105
+hardwork_any_hit,2.1 After Submit,FT,0.3499427352582692,103
+hardwork_any_hit,2.1 After Submit,MT,0.3577152014652014,104
+hardwork_any_hit,2.1 After Submit,FH,0.3488788719371243,103
+hardwork_any_hit,2.1 After Submit,MH,0.3489297161172161,104
+hardwork_any_hit,2.1 After Submit,FB,0.3663265306122449,105
+hardwork_any_hit,2.1 After Submit,MB,0.35083023594053,104
+hardwork_any_hit,2.Submit,FT,0.3789883630219764,105
+hardwork_any_hit,2.Submit,MT,0.3661960945994559,105
+hardwork_any_hit,2.Submit,FH,0.3592883724462671,105
+hardwork_any_hit,2.Submit,MH,0.3733156393870679,105
+hardwork_any_hit,2.Submit,FB,0.3756879040824197,105
+hardwork_any_hit,2.Submit,MB,0.354177226446134,105
+talented_any_hit,0.Setup,FT,0.1667697381983096,105
+talented_any_hit,0.Setup,MT,0.1614512471655328,105
+talented_any_hit,0.Setup,FH,0.1786745001030715,105
+talented_any_hit,0.Setup,MH,0.1771779014636157,105
+talented_any_hit,0.Setup,FB,0.1760482374768089,105
+talented_any_hit,0.Setup,MB,0.1698309626881055,105
+talented_any_hit,1.1 After Submit,FT,0.1479035250463821,105
+talented_any_hit,1.1 After Submit,MT,0.1649729635443921,105
+talented_any_hit,1.1 After Submit,FH,0.1523294166151308,105
+talented_any_hit,1.1 After Submit,MH,0.1634302205730777,105
+talented_any_hit,1.1 After Submit,FB,0.1726242011956297,105
+talented_any_hit,1.1 After Submit,MB,0.1673613687899402,105
+talented_any_hit,1.Submit,FT,0.1753865182436611,105
+talented_any_hit,1.Submit,MT,0.164859768468791,105
+talented_any_hit,1.Submit,FH,0.1794908266336837,105
+talented_any_hit,1.Submit,MH,0.1715275200989486,105
+talented_any_hit,1.Submit,FB,0.1598721913007627,105
+talented_any_hit,1.Submit,MB,0.1683570397856112,105
+talented_any_hit,2.1 After Submit,FT,0.1653085991678224,103
+talented_any_hit,2.1 After Submit,MT,0.1704155219780219,104
+talented_any_hit,2.1 After Submit,FH,0.1707119741100323,103
+talented_any_hit,2.1 After Submit,MH,0.1646348443223443,104
+talented_any_hit,2.1 After Submit,FB,0.1706065759637188,105
+talented_any_hit,2.1 After Submit,MB,0.16354739010989,104
+talented_any_hit,2.Submit,FT,0.1646045286801589,105
+talented_any_hit,2.Submit,MT,0.1648199481812927,105
+talented_any_hit,2.Submit,FH,0.1661475116362334,105
+talented_any_hit,2.Submit,MH,0.1704552325980897,105
+talented_any_hit,2.Submit,FB,0.1768381940761419,105
+talented_any_hit,2.Submit,MB,0.1702822543158677,105
+any_hardwork_family,0.Setup,FT,0.4709132137703566,105
+any_hardwork_family,0.Setup,MT,0.4532879818594104,105
+any_hardwork_family,0.Setup,FH,0.4675118532261389,105
+any_hardwork_family,0.Setup,MH,0.4671717171717172,105
+any_hardwork_family,0.Setup,FB,0.4687404658833229,105
+any_hardwork_family,0.Setup,MB,0.4641104926819212,105
+any_hardwork_family,1.1 After Submit,FT,0.4559884559884559,105
+any_hardwork_family,1.1 After Submit,MT,0.4723914181057038,105
+any_hardwork_family,1.1 After Submit,FH,0.4592764378478663,105
+any_hardwork_family,1.1 After Submit,MH,0.452794189937047,105
+any_hardwork_family,1.1 After Submit,FB,0.4730364873222016,105
+any_hardwork_family,1.1 After Submit,MB,0.4744119769119769,105
+any_hardwork_family,1.Submit,FT,0.4703731189445475,105
+any_hardwork_family,1.Submit,MT,0.4675020885547201,105
+any_hardwork_family,1.Submit,FH,0.4863821892393321,105
+any_hardwork_family,1.Submit,MH,0.4796206967635539,105
+any_hardwork_family,1.Submit,FB,0.4686044114615543,105
+any_hardwork_family,1.Submit,MB,0.4554524840239126,105
+any_hardwork_family,2.1 After Submit,FT,0.466245324255033,103
+any_hardwork_family,2.1 After Submit,MT,0.4846611721611721,104
+any_hardwork_family,2.1 After Submit,FH,0.4684177068885807,103
+any_hardwork_family,2.1 After Submit,MH,0.4659455128205128,104
+any_hardwork_family,2.1 After Submit,FB,0.4780895691609977,105
+any_hardwork_family,2.1 After Submit,MB,0.4624592625511743,104
+any_hardwork_family,2.Submit,FT,0.4782002700069926,105
+any_hardwork_family,2.Submit,MT,0.4619897251830024,105
+any_hardwork_family,2.Submit,FH,0.4637643893282991,105
+any_hardwork_family,2.Submit,MH,0.4680114065828351,105
+any_hardwork_family,2.Submit,FB,0.4707230845554596,105
+any_hardwork_family,2.Submit,MB,0.4674435430737951,105
+any_talented_family,0.Setup,FT,0.590599876314162,105
+any_talented_family,0.Setup,MT,0.5841269841269842,105
+any_talented_family,0.Setup,FH,0.5992166563595135,105
+any_talented_family,0.Setup,MH,0.5981282209853638,105
+any_talented_family,0.Setup,FB,0.598359101216244,105
+any_talented_family,0.Setup,MB,0.5851576994434138,105
+any_talented_family,1.1 After Submit,FT,0.5471119356833642,105
+any_talented_family,1.1 After Submit,MT,0.5656863771149485,105
+any_talented_family,1.1 After Submit,FH,0.5519377447948877,105
+any_talented_family,1.1 After Submit,MH,0.5691530691530691,105
+any_talented_family,1.1 After Submit,FB,0.5735518449804164,105
+any_talented_family,1.1 After Submit,MB,0.5672186147186147,105
+any_talented_family,1.Submit,FT,0.5955473098330241,105
+any_talented_family,1.Submit,MT,0.5897314715359828,105
+any_talented_family,1.Submit,FH,0.5993114821686251,105
+any_talented_family,1.Submit,MH,0.5811750154607297,105
+any_talented_family,1.Submit,FB,0.5904267161410018,105
+any_talented_family,1.Submit,MB,0.5846629560915275,105
+any_talented_family,2.1 After Submit,FT,0.5702491278947589,103
+any_talented_family,2.1 After Submit,MT,0.5798134157509157,104
+any_talented_family,2.1 After Submit,FH,0.592204114655571,103
+any_talented_family,2.1 After Submit,MH,0.5718921703296703,104
+any_talented_family,2.1 After Submit,FB,0.5774659863945578,105
+any_talented_family,2.1 After Submit,MB,0.5699068088773971,104
+any_talented_family,2.Submit,FT,0.594230217339461,105
+any_talented_family,2.Submit,MT,0.5905510487023092,105
+any_talented_family,2.Submit,FH,0.574736625112565,105
+any_talented_family,2.Submit,MH,0.5981764928193499,105
+any_talented_family,2.Submit,FB,0.5966713851941627,105
+any_talented_family,2.Submit,MB,0.5869248709584843,105
+tilt,0.Setup,FT,0.0305177626606197,105
+tilt,0.Setup,MT,0.0319538926681783,105
+tilt,0.Setup,FH,0.0296296296296296,105
+tilt,0.Setup,MH,0.0320136741565312,105
+tilt,0.Setup,FB,0.0321050642479213,105
+tilt,0.Setup,MB,0.0272744451315879,105
+tilt,1.1 After Submit,FT,0.0178423692709406,105
+tilt,1.1 After Submit,MT,0.0195906738763881,105
+tilt,1.1 After Submit,FH,0.0168367346938775,105
+tilt,1.1 After Submit,MH,0.0283018304446875,105
+tilt,1.1 After Submit,FB,0.0280629423486566,105
+tilt,1.1 After Submit,MB,0.0223733938019652,105
+tilt,1.Submit,FT,0.0297354497354497,105
+tilt,1.Submit,MT,0.032193977006007,105
+tilt,1.Submit,FH,0.0240589569160997,105
+tilt,1.Submit,MH,0.0217109874252731,105
+tilt,1.Submit,FB,0.0246560846560846,105
+tilt,1.Submit,MB,0.0275132275132275,105
+tilt,2.1 After Submit,FT,0.0231107888874879,103
+tilt,2.1 After Submit,MT,0.0256314865689865,104
+tilt,2.1 After Submit,FH,0.0294344274926799,103
+tilt,2.1 After Submit,MH,0.0231236645299145,104
+tilt,2.1 After Submit,FB,0.0291713907785336,105
+tilt,2.1 After Submit,MB,0.0271131289054083,104
+tilt,2.Submit,FT,0.024543866368096,105
+tilt,2.Submit,MT,0.029138860931578,105
+tilt,2.Submit,FH,0.026575819057022,105
+tilt,2.Submit,MH,0.0280597070478022,105
+tilt,2.Submit,FB,0.0292673081105559,105
+tilt,2.Submit,MB,0.0275283177243961,105

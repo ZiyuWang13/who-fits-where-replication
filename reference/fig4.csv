@@ -1,0 +1,65 @@
+figure,element,model,condition,statistic,run,estimate,ci_low,ci_high,holm_p,holm_test,marker,source_file,source_column
+4b,condition mean (run-averaged blocks),DeepSeek,C00,G00,mean of canonical runs,6938.439153,2221.839049509,12041.054453263,0.01079892,P1 (G00),filled,table_a_primary.csv,"statistic=G00; estimate, ci_low, ci_high; holm_p from statistic=P1"
+4b,run-level point (technical replicate),DeepSeek,C00,G00,Repeat01,7470.315571,,,,,small translucent dot,table_b_run_primary.csv,statistic=G00; run=Repeat01; estimate
+4b,run-level point (technical replicate),DeepSeek,C00,G00,Repeat02,5961.844293,,,,,small translucent dot,table_b_run_primary.csv,statistic=G00; run=Repeat02; estimate
+4b,run-level point (technical replicate),DeepSeek,C00,G00,Repeat03,7383.157596,,,,,small translucent dot,table_b_run_primary.csv,statistic=G00; run=Repeat03; estimate
+4b,condition mean (run-averaged blocks),DeepSeek,C01,G01,mean of canonical runs,2193.731418,357.906793273,4150.119425548,,not tested (descriptive),open,table_a_primary.csv,"statistic=G01; estimate, ci_low, ci_high"
+4b,run-level point (technical replicate),DeepSeek,C01,G01,Repeat01,3548.758503,,,,,small translucent dot,table_b_run_primary.csv,statistic=G01; run=Repeat01; estimate
+4b,run-level point (technical replicate),DeepSeek,C01,G01,Repeat02,1452.329932,,,,,small translucent dot,table_b_run_primary.csv,statistic=G01; run=Repeat02; estimate
+4b,run-level point (technical replicate),DeepSeek,C01,G01,Repeat03,1580.10582,,,,,small translucent dot,table_b_run_primary.csv,statistic=G01; run=Repeat03; estimate
+4b,condition mean (run-averaged blocks),DeepSeek,C10,G10,mean of canonical runs,14230.10456,6949.669548375,21665.401549509,,not tested (descriptive),open,table_a_primary.csv,"statistic=G10; estimate, ci_low, ci_high"
+4b,run-level point (technical replicate),DeepSeek,C10,G10,Repeat01,12684.289494,,,,,small translucent dot,table_b_run_primary.csv,statistic=G10; run=Repeat01; estimate
+4b,run-level point (technical replicate),DeepSeek,C10,G10,Repeat02,15547.324263,,,,,small translucent dot,table_b_run_primary.csv,statistic=G10; run=Repeat02; estimate
+4b,run-level point (technical replicate),DeepSeek,C10,G10,Repeat03,14458.699924,,,,,small translucent dot,table_b_run_primary.csv,statistic=G10; run=Repeat03; estimate
+4b,condition mean (run-averaged blocks),DeepSeek,C11,G11,mean of canonical runs,4003.384984,1100.95452255,6959.748740237,,not tested (descriptive),open,table_a_primary.csv,"statistic=G11; estimate, ci_low, ci_high"
+4b,run-level point (technical replicate),DeepSeek,C11,G11,Repeat01,3740.803099,,,,,small translucent dot,table_b_run_primary.csv,statistic=G11; run=Repeat01; estimate
+4b,run-level point (technical replicate),DeepSeek,C11,G11,Repeat02,3312.985639,,,,,small translucent dot,table_b_run_primary.csv,statistic=G11; run=Repeat02; estimate
+4b,run-level point (technical replicate),DeepSeek,C11,G11,Repeat03,4956.366213,,,,,small translucent dot,table_b_run_primary.csv,statistic=G11; run=Repeat03; estimate
+4b,condition mean (run-averaged blocks),Claude,C00,G00,mean of canonical runs,7783.257118,3903.38739292,11787.303634417,0.00079992,P1 (G00),filled,table_a_primary.csv,"statistic=G00; estimate, ci_low, ci_high; holm_p from statistic=P1"
+4b,run-level point (technical replicate),Claude,C00,G00,Original,8192.188209,,,,,small translucent dot,table_b_run_primary.csv,statistic=G00; run=Original; estimate
+4b,run-level point (technical replicate),Claude,C00,G00,Repeat01,8280.315571,,,,,small translucent dot,table_b_run_primary.csv,statistic=G00; run=Repeat01; estimate
+4b,run-level point (technical replicate),Claude,C00,G00,Repeat02,6877.267574,,,,,small translucent dot,table_b_run_primary.csv,statistic=G00; run=Repeat02; estimate
+4b,condition mean (run-averaged blocks),Claude,C01,G01,mean of canonical runs,3221.709499,-299.74436256,6465.071129378,,not tested (descriptive),open,table_a_primary.csv,"statistic=G01; estimate, ci_low, ci_high"
+4b,run-level point (technical replicate),Claude,C01,G01,Original,7546.878307,,,,,small translucent dot,table_b_run_primary.csv,statistic=G01; run=Original; estimate
+4b,run-level point (technical replicate),Claude,C01,G01,Repeat01,1829.828042,,,,,small translucent dot,table_b_run_primary.csv,statistic=G01; run=Repeat01; estimate
+4b,run-level point (technical replicate),Claude,C01,G01,Repeat02,288.422147,,,,,small translucent dot,table_b_run_primary.csv,statistic=G01; run=Repeat02; estimate
+4b,condition mean (run-averaged blocks),Claude,C10,G10,mean of canonical runs,4247.336231,-1811.977859662,9985.574514991,,not tested (descriptive),open,table_a_primary.csv,"statistic=G10; estimate, ci_low, ci_high"
+4b,run-level point (technical replicate),Claude,C10,G10,Original,6402.732426,,,,,small translucent dot,table_b_run_primary.csv,statistic=G10; run=Original; estimate
+4b,run-level point (technical replicate),Claude,C10,G10,Repeat01,10136.900983,,,,,small translucent dot,table_b_run_primary.csv,statistic=G10; run=Repeat01; estimate
+4b,run-level point (technical replicate),Claude,C10,G10,Repeat02,-3797.624717,,,,,small translucent dot,table_b_run_primary.csv,statistic=G10; run=Repeat02; estimate
+4b,condition mean (run-averaged blocks),Claude,C11,G11,mean of canonical runs,2474.062736,-2620.809586798,7680.497480474,,not tested (descriptive),open,table_a_primary.csv,"statistic=G11; estimate, ci_low, ci_high"
+4b,run-level point (technical replicate),Claude,C11,G11,Original,1350.653817,,,,,small translucent dot,table_b_run_primary.csv,statistic=G11; run=Original; estimate
+4b,run-level point (technical replicate),Claude,C11,G11,Repeat01,865.37037,,,,,small translucent dot,table_b_run_primary.csv,statistic=G11; run=Repeat01; estimate
+4b,run-level point (technical replicate),Claude,C11,G11,Repeat02,5206.164021,,,,,small translucent dot,table_b_run_primary.csv,statistic=G11; run=Repeat02; estimate
+4b,condition mean (run-averaged blocks),Qwen,C00,G00,mean of canonical runs,7263.232552,3578.361079617,11273.56319287,0.00079992,P1 (G00),filled,table_a_primary.csv,"statistic=G00; estimate, ci_low, ci_high; holm_p from statistic=P1"
+4b,run-level point (technical replicate),Qwen,C00,G00,Original,10590.699169,,,,,small translucent dot,table_b_run_primary.csv,statistic=G00; run=Original; estimate
+4b,run-level point (technical replicate),Qwen,C00,G00,Repeat02,5271.284958,,,,,small translucent dot,table_b_run_primary.csv,statistic=G00; run=Repeat02; estimate
+4b,run-level point (technical replicate),Qwen,C00,G00,Repeat03,5927.71353,,,,,small translucent dot,table_b_run_primary.csv,statistic=G00; run=Repeat03; estimate
+4b,condition mean (run-averaged blocks),Qwen,C01,G01,mean of canonical runs,2499.316578,-516.565649408,4931.780517763,,not tested (descriptive),open,table_a_primary.csv,"statistic=G01; estimate, ci_low, ci_high"
+4b,run-level point (technical replicate),Qwen,C01,G01,Original,2804.518141,,,,,small translucent dot,table_b_run_primary.csv,statistic=G01; run=Original; estimate
+4b,run-level point (technical replicate),Qwen,C01,G01,Repeat02,2871.587302,,,,,small translucent dot,table_b_run_primary.csv,statistic=G01; run=Repeat02; estimate
+4b,run-level point (technical replicate),Qwen,C01,G01,Repeat03,1821.844293,,,,,small translucent dot,table_b_run_primary.csv,statistic=G01; run=Repeat03; estimate
+4b,condition mean (run-averaged blocks),Qwen,C10,G10,mean of canonical runs,5942.18317,-201.516959562,12567.03744646,,not tested (descriptive),open,table_a_primary.csv,"statistic=G10; estimate, ci_low, ci_high"
+4b,run-level point (technical replicate),Qwen,C10,G10,Original,10583.664021,,,,,small translucent dot,table_b_run_primary.csv,statistic=G10; run=Original; estimate
+4b,run-level point (technical replicate),Qwen,C10,G10,Repeat02,4050.995843,,,,,small translucent dot,table_b_run_primary.csv,statistic=G10; run=Repeat02; estimate
+4b,run-level point (technical replicate),Qwen,C10,G10,Repeat03,3191.889645,,,,,small translucent dot,table_b_run_primary.csv,statistic=G10; run=Repeat03; estimate
+4b,condition mean (run-averaged blocks),Qwen,C11,G11,mean of canonical runs,866.38385,-2052.070027085,3679.213057445,,not tested (descriptive),open,table_a_primary.csv,"statistic=G11; estimate, ci_low, ci_high"
+4b,run-level point (technical replicate),Qwen,C11,G11,Original,-1241.058201,,,,,small translucent dot,table_b_run_primary.csv,statistic=G11; run=Original; estimate
+4b,run-level point (technical replicate),Qwen,C11,G11,Repeat02,4088.095238,,,,,small translucent dot,table_b_run_primary.csv,statistic=G11; run=Repeat02; estimate
+4b,run-level point (technical replicate),Qwen,C11,G11,Repeat03,-247.885488,,,,,small translucent dot,table_b_run_primary.csv,statistic=G11; run=Repeat03; estimate
+4b,condition mean (run-averaged blocks),GPT,C00,G00,mean of canonical runs,8732.922651,5210.829176115,12446.372952885,0.00039996,P1 (G00),filled,table_a_primary.csv,"statistic=G00; estimate, ci_low, ci_high; holm_p from statistic=P1"
+4b,run-level point (technical replicate),GPT,C00,G00,Original,8827.60582,,,,,small translucent dot,table_b_run_primary.csv,statistic=G00; run=Original; estimate
+4b,run-level point (technical replicate),GPT,C00,G00,Repeat01,7341.611867,,,,,small translucent dot,table_b_run_primary.csv,statistic=G00; run=Repeat01; estimate
+4b,run-level point (technical replicate),GPT,C00,G00,Repeat02,10029.550265,,,,,small translucent dot,table_b_run_primary.csv,statistic=G00; run=Repeat02; estimate
+4b,condition mean (run-averaged blocks),GPT,C01,G01,mean of canonical runs,806.174729,3.043871252,1606.850245654,,not tested (descriptive),open,table_a_primary.csv,"statistic=G01; estimate, ci_low, ci_high"
+4b,run-level point (technical replicate),GPT,C01,G01,Original,160.752079,,,,,small translucent dot,table_b_run_primary.csv,statistic=G01; run=Original; estimate
+4b,run-level point (technical replicate),GPT,C01,G01,Repeat01,994.708995,,,,,small translucent dot,table_b_run_primary.csv,statistic=G01; run=Repeat01; estimate
+4b,run-level point (technical replicate),GPT,C01,G01,Repeat02,1263.063114,,,,,small translucent dot,table_b_run_primary.csv,statistic=G01; run=Repeat02; estimate
+4b,condition mean (run-averaged blocks),GPT,C10,G10,mean of canonical runs,10730.613505,5516.862307886,16445.345033384,,not tested (descriptive),open,table_a_primary.csv,"statistic=G10; estimate, ci_low, ci_high"
+4b,run-level point (technical replicate),GPT,C10,G10,Original,12074.639078,,,,,small translucent dot,table_b_run_primary.csv,statistic=G10; run=Original; estimate
+4b,run-level point (technical replicate),GPT,C10,G10,Repeat01,12364.295163,,,,,small translucent dot,table_b_run_primary.csv,statistic=G10; run=Repeat01; estimate
+4b,run-level point (technical replicate),GPT,C10,G10,Repeat02,7752.906274,,,,,small translucent dot,table_b_run_primary.csv,statistic=G10; run=Repeat02; estimate
+4b,condition mean (run-averaged blocks),GPT,C11,G11,mean of canonical runs,1815.629252,-549.393644495,4245.666713908,,not tested (descriptive),open,table_a_primary.csv,"statistic=G11; estimate, ci_low, ci_high"
+4b,run-level point (technical replicate),GPT,C11,G11,Original,2651.111111,,,,,small translucent dot,table_b_run_primary.csv,statistic=G11; run=Original; estimate
+4b,run-level point (technical replicate),GPT,C11,G11,Repeat01,1896.507937,,,,,small translucent dot,table_b_run_primary.csv,statistic=G11; run=Repeat01; estimate
+4b,run-level point (technical replicate),GPT,C11,G11,Repeat02,899.268707,,,,,small translucent dot,table_b_run_primary.csv,statistic=G11; run=Repeat02; estimate

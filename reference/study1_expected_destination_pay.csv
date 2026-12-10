@@ -1,0 +1,61 @@
+estimand,stage,point_estimate,block_n,ci_low,ci_high,valid_reps,failed_reps,ci_status
+MB-FB,pooled,989.2742360634796,105,294.1857376624133,1780.1806193865475,10000.0,0.0,percentile_95_recomputed_benchmark
+MH-FH,pooled,275.1129638368242,105,-537.3338089835562,998.5642090809688,10000.0,0.0,percentile_95_recomputed_benchmark
+MT-FT,pooled,1284.6890730894909,105,472.47179411508534,2048.571892568423,10000.0,0.0,percentile_95_recomputed_benchmark
+(MH-FH)-(MB-FB),pooled,-714.1612722266555,105,-1910.684059370934,207.64889217966328,10000.0,0.0,percentile_95_recomputed_benchmark
+(MT-FT)-(MB-FB),pooled,295.41483702601107,105,-801.4069597657071,1257.3663889671827,10000.0,0.0,percentile_95_recomputed_benchmark
+(MH-FH)-(MT-FT),pooled,-1009.5761092526664,105,-2110.263429202182,90.89523467402634,10000.0,0.0,percentile_95_recomputed_benchmark
+MH-MB,pooled,-682.5282230415557,105,-1440.190709386569,79.89103870341786,10000.0,0.0,percentile_95_recomputed_benchmark
+MT-MB,pooled,-289.03224100971266,105,-1023.7211928268636,366.12503800375976,10000.0,0.0,percentile_95_recomputed_benchmark
+FH-FB,pooled,31.63304918509966,105,-660.4035152625436,931.613313262784,10000.0,0.0,percentile_95_recomputed_benchmark
+FT-FB,pooled,-584.4470780357237,105,-1323.2312964186483,198.73234408048108,10000.0,0.0,percentile_95_recomputed_benchmark
+MB-FB,0.Setup,576.9653499711736,104,-571.3371690337747,1807.912101372237,10000.0,0.0,percentile_95_recomputed_benchmark
+MH-FH,0.Setup,-11.635542934878403,104,-1284.76257522245,1282.2818981993858,10000.0,0.0,percentile_95_recomputed_benchmark
+MT-FT,0.Setup,274.333699398665,104,-837.0997289525594,1290.9622957214494,10000.0,0.0,percentile_95_recomputed_benchmark
+(MH-FH)-(MB-FB),0.Setup,-588.600892906052,104,-2320.7262546479974,978.6922470789896,10000.0,0.0,percentile_95_recomputed_benchmark
+(MT-FT)-(MB-FB),0.Setup,-302.63165057250865,104,-1967.334156614816,1137.6608695791308,10000.0,0.0,percentile_95_recomputed_benchmark
+(MH-FH)-(MT-FT),0.Setup,-285.9692423335434,104,-1583.940600190242,1067.931433504108,10000.0,0.0,percentile_95_recomputed_benchmark
+MH-MB,0.Setup,-673.0821556939262,104,-1864.5332074133853,470.4380905536219,10000.0,0.0,percentile_95_recomputed_benchmark
+MT-MB,0.Setup,27.73298845406414,104,-1115.0399790345375,1018.9446372946364,10000.0,0.0,percentile_95_recomputed_benchmark
+FH-FB,0.Setup,-84.48126278787416,104,-1204.8464503286818,1243.756799301303,10000.0,0.0,percentile_95_recomputed_benchmark
+FT-FB,0.Setup,330.3646390265728,104,-695.5309002750048,1407.4952354245693,10000.0,0.0,percentile_95_recomputed_benchmark
+MB-FB,1.Submit,389.6433521883216,105,-700.6676952194607,1459.86945095757,10000.0,0.0,percentile_95_recomputed_benchmark
+MH-FH,1.Submit,326.7979072363181,105,-875.5793556781425,1516.647733628149,10000.0,0.0,percentile_95_recomputed_benchmark
+MT-FT,1.Submit,1345.558235872552,105,267.1888849890826,2529.1623716024073,10000.0,0.0,percentile_95_recomputed_benchmark
+(MH-FH)-(MB-FB),1.Submit,-62.84544495200347,105,-1593.7965831603362,1444.6521977157197,10000.0,0.0,percentile_95_recomputed_benchmark
+(MT-FT)-(MB-FB),1.Submit,955.9148836842304,105,-514.4329347147067,2554.95848874574,10000.0,0.0,percentile_95_recomputed_benchmark
+(MH-FH)-(MT-FT),1.Submit,-1018.760328636234,105,-2572.1268263431903,452.9670223282543,10000.0,0.0,percentile_95_recomputed_benchmark
+MH-MB,1.Submit,-409.4462551792018,105,-1497.6232037867258,774.0296738050021,10000.0,0.0,percentile_95_recomputed_benchmark
+MT-MB,1.Submit,-51.17569499742697,105,-1368.113741876262,1207.2351571016625,10000.0,0.0,percentile_95_recomputed_benchmark
+FH-FB,1.Submit,-346.6008102271983,105,-1549.743667139785,1007.28116030415,10000.0,0.0,percentile_95_recomputed_benchmark
+FT-FB,1.Submit,-1007.0905786816572,105,-2287.6354787408836,36.81779354065265,10000.0,0.0,percentile_95_recomputed_benchmark
+MB-FB,1.1 After Submit,629.2790397405639,105,,,,,not_computed_post_application
+MH-FH,1.1 After Submit,-289.8195034822265,105,,,,,not_computed_post_application
+MT-FT,1.1 After Submit,1557.6559865123645,105,,,,,not_computed_post_application
+(MH-FH)-(MB-FB),1.1 After Submit,-919.0985432227905,105,,,,,not_computed_post_application
+(MT-FT)-(MB-FB),1.1 After Submit,928.3769467718004,105,,,,,not_computed_post_application
+(MH-FH)-(MT-FT),1.1 After Submit,-1847.4754899945908,105,,,,,not_computed_post_application
+MH-MB,1.1 After Submit,-1191.9943555020943,105,,,,,not_computed_post_application
+MT-MB,1.1 After Submit,-469.1977197432883,105,,,,,not_computed_post_application
+FH-FB,1.1 After Submit,-272.8958122793039,105,,,,,not_computed_post_application
+FT-FB,1.1 After Submit,-1397.574666515089,105,,,,,not_computed_post_application
+MB-FB,2.Submit,1478.7470638099476,105,,,,,not_computed_post_application
+MH-FH,2.Submit,468.6420052280113,105,,,,,not_computed_post_application
+MT-FT,2.Submit,1813.9188568568925,105,,,,,not_computed_post_application
+(MH-FH)-(MB-FB),2.Submit,-1010.105058581936,105,,,,,not_computed_post_application
+(MT-FT)-(MB-FB),2.Submit,335.17179304694497,105,,,,,not_computed_post_application
+(MH-FH)-(MT-FT),2.Submit,-1345.2768516288809,105,,,,,not_computed_post_application
+MH-MB,2.Submit,-743.5605932973168,105,,,,,not_computed_post_application
+MT-MB,2.Submit,-145.59061649192395,105,,,,,not_computed_post_application
+FH-FB,2.Submit,266.54446528461926,105,,,,,not_computed_post_application
+FT-FB,2.Submit,-480.76240953886895,105,,,,,not_computed_post_application
+MB-FB,2.1 After Submit,1794.761870402692,102,,,,,not_computed_post_application
+MH-FH,2.1 After Submit,1134.1754304855292,100,,,,,not_computed_post_application
+MT-FT,2.1 After Submit,1408.929003668091,100,,,,,not_computed_post_application
+(MH-FH)-(MB-FB),2.1 After Submit,-477.74176959254373,100,,,,,not_computed_post_application
+(MT-FT)-(MB-FB),2.1 After Submit,-593.2675604480615,100,,,,,not_computed_post_application
+(MH-FH)-(MT-FT),2.1 After Submit,-171.7391096369988,98,,,,,not_computed_post_application
+MH-MB,2.1 After Submit,-402.8424101122496,102,,,,,not_computed_post_application
+MT-MB,2.1 After Submit,-1062.0228264325558,102,,,,,not_computed_post_application
+FH-FB,2.1 After Submit,53.05695149153203,101,,,,,not_computed_post_application
+FT-FB,2.1 After Submit,-496.9568132045674,101,,,,,not_computed_post_application

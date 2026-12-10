@@ -1,0 +1,2 @@
+statistic,N_blocks,observed_T,null_mean,p_plus1,R,seed,non_invariant
+variance across 15 pair means,105,0.0005354153833842166,0.0001306785845773077,0.0002999700029997,10000,20261109,True
