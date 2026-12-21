@@ -1,48 +1,50 @@
 manuscript_location,analysis,public_data,script,reproducible_from_public_data,verification,status,note
-Results 2.1; SI Table 2C,"F1 advertised-wage contrasts (CR1, Holm) + occupation-label sensitivity",T1,study1_wage_and_accounting.py,yes,14/14 match (tol 1e-09 relative),PASS,
-Exploratory,F1 by data-collection batch,T1,study1_wage_and_accounting.py,yes,14/14 match (tol 1e-09 relative),PASS,
-Results 2.1; Table 1b,SDR v2.2 pooled contrasts (F2) with Holm,T1,study1_sdr_alignment_keywords.py,yes,3/3 match (tol 1e-09),PASS,
-Results 2.1; Table 1a,SDR v2.2 stage-specific pair SDR and tested contrasts,T1,study1_sdr_alignment_keywords.py,yes,30/30 match (tol 1e-09),PASS,
-SI 2A,SDR v2.2 all 15 pairs by stage,T1,study1_sdr_alignment_keywords.py,yes,75/75 match (tol 1e-09),PASS,
-SI 2A,SDR v2.2 stage transitions,T1,study1_sdr_alignment_keywords.py,yes,30/30 match (tol 1e-09),PASS,
-Results 2.1,"SDR omnibus permutation test (pooled, 10,000 permutations)",T1,study1_sdr_alignment_keywords.py,yes,1/1 match (tol 1e-09),PASS,
-SI 2A,SDR omnibus permutation tests by stage,T1,study1_sdr_alignment_keywords.py,yes,5/5 match (tol 1e-09),PASS,
-Results 2.2; Fig. 2a,Occupational alignment shares and bootstrap CIs,T1,study1_sdr_alignment_keywords.py,yes,240/240 match (tol 1e-09),PASS,
-Fig. 2a,Pooled alignment shares,T1,study1_sdr_alignment_keywords.py,yes,3/3 match (tol 1e-09),PASS,
-Results 2.2; SI Table 2D1,"Expected destination-category pay (10,000 replicates)",T1,study1_wage_and_accounting.py,yes,60/60 match (tol 1e-08),PASS,
-Fig. 2b; Table 5,Expected pay by profile and stage,T1,study1_wage_and_accounting.py,yes,30/30 match (tol 0.005),PASS,
-Results 2.2; SI Table 2D2,"Destination-category FE accounting (2,000-draw bootstrap)",T1,study1_wage_and_accounting.py,yes,12/12 match (tol 1e-07),PASS,
-Fig. 2c; Table 6,Base/FE coefficients and CR1 p-values,T1,study1_wage_and_accounting.py,yes,7/7 match (tol 1e-07),PASS,
-Results 2.2; SI Table 2D,Job-characteristic coefficients,T1,study1_wage_and_accounting.py,yes,3/3 match (tol 1e-08 relative),PASS,
-"SI Tables C1.1–C3.1, C1.2, C2.2",Job characteristics by profile and stage,T1,study1_wage_and_accounting.py,yes,150/150 match (tol 1e-09),PASS,
-SI 2C,Mean wage by characteristic level,T1,study1_wage_and_accounting.py,yes,17/17 match (tol 1e-06),PASS,
-"SI Tables E1, D4",Keyword distributions,T1,study1_sdr_alignment_keywords.py,yes,10/10 match (tol 1e-09),PASS,
-"SI Tables E2, D3, D5–D7",Keyword shares by profile and stage,T1,study1_sdr_alignment_keywords.py,yes,150/150 match (tol 1e-09),PASS,
-SI Table D8 Panel A,Keyword recommendation-probability panel,T1,study1_sdr_alignment_keywords.py,yes,9/9 match (tol 1e-09),PASS,
-SI Table D8 Panel B,Panel sample and within R²,T1,study1_sdr_alignment_keywords.py,yes,1/1 match (tol 1e-12),PASS,
-Results 2.3; SI Table E1a,Recruiter reaction 1 views and intentions (Holm by outcome),T1,study1_recruiter.py,yes,14/14 match (tol 1e-09),PASS,
-Results 2.3,Submission-normalised attention,T1,study1_recruiter.py,yes,18/18 match (tol 1e-09),PASS,
-Results 2.3; Fig. 3,"Responded-job wage and tier contrasts (estimates, CIs)",T1,study1_recruiter.py,yes,126/126 match (tol 1e-09),PASS,
-Exploratory,Responded-job contrasts: bootstrap tail p,T1,study1_recruiter.py,yes,112/126 match (tol 1e-09),NEEDS ATTENTION,exploratory tail p; tie-sensitive at exactly-zero bootstrap means; not reported in the manuscript
-SI Table E2,Mean wages of jobs linked to recruiter responses,T1,study1_recruiter.py,yes,18/18 match (tol 1e-09),PASS,
+Results 2.1; Table 2; SI Table S8,"F1 advertised-wage contrasts (CR1, Holm) + occupation-label sensitivity",T1,study1_wage_and_accounting.py,yes,14/14 match (tol 1e-09 relative),PASS,
+"Results 2.1; Table 2 (MH–FH, MT–FT); SI Table S8",Direct male–female wage gaps within hardworking and talented profiles (exploratory; Holm within the two contrasts),T1,study1_wage_and_accounting.py,yes,2/2 match (tol 1e-09 relative),PASS,exploratory; same model as F1; the seven-contrast F1 family is unchanged
+Exploratory (not reported),F1 by data-collection batch,T1,study1_wage_and_accounting.py,yes,14/14 match (tol 1e-09 relative),PASS,
+"Results 2.1, 2.3; Table 1b; SI Table S6","SDR pooled contrasts (F2) on the post hoc common sample of 522 complete six-profile block-stages, with Holm",T1,study1_sdr_alignment_keywords.py,yes,3/3 match (tol 1e-09),PASS,post hoc; v2.2 available-stage results kept as sensitivity
+SI Table S6 note (all available stages; sensitivity),SDR v2.2 pooled contrasts (F2) with Holm,T1,study1_sdr_alignment_keywords.py,yes,3/3 match (tol 1e-09),PASS,
+"Results 2.1, 2.3; Table 1a; SI Table S5",SDR v2.2 stage-specific pair SDR and tested contrasts,T1,study1_sdr_alignment_keywords.py,yes,30/30 match (tol 1e-09),PASS,
+SI Note 2A,SDR v2.2 all 15 pairs by stage,T1,study1_sdr_alignment_keywords.py,yes,75/75 match (tol 1e-09),PASS,
+SI Note 2A,SDR v2.2 stage transitions,T1,study1_sdr_alignment_keywords.py,yes,30/30 match (tol 1e-09),PASS,
+Results 2.1; SI Table S6 note,"SDR omnibus permutation test (pooled, 10,000 permutations)",T1,study1_sdr_alignment_keywords.py,yes,1/1 match (tol 1e-09),PASS,
+SI Note 2A,SDR omnibus permutation tests by stage,T1,study1_sdr_alignment_keywords.py,yes,5/5 match (tol 1e-09),PASS,
+Results 2.2; Fig. 1a,Occupational alignment shares and bootstrap CIs,T1,study1_sdr_alignment_keywords.py,yes,240/240 match (tol 1e-09),PASS,
+Fig. 1a,Pooled alignment shares,T1,study1_sdr_alignment_keywords.py,yes,3/3 match (tol 1e-09),PASS,
+Results 2.2; SI Table S15,"Expected destination-category pay (10,000 replicates)",T1,study1_wage_and_accounting.py,yes,60/60 match (tol 1e-08),PASS,
+Fig. 1b,Expected pay by profile and stage,T1,study1_wage_and_accounting.py,yes,30/30 match (tol 0.005),PASS,
+Results 2.2; SI Table S16,"Destination-category FE accounting (2,000-draw bootstrap)",T1,study1_wage_and_accounting.py,yes,12/12 match (tol 1e-07),PASS,
+Fig. 1c,Base/FE coefficients and CR1 p-values,T1,study1_wage_and_accounting.py,yes,7/7 match (tol 1e-07),PASS,
+Results 2.2; SI Table S9,Job-characteristic coefficients,T1,study1_wage_and_accounting.py,yes,3/3 match (tol 1e-08 relative),PASS,
+SI Tables S10–S14,Job characteristics by profile and stage,T1,study1_wage_and_accounting.py,yes,150/150 match (tol 1e-09),PASS,
+SI Note 2C,Mean wage by characteristic level,T1,study1_wage_and_accounting.py,yes,17/17 match (tol 1e-06),PASS,
+"SI Tables S17, S20",Keyword distributions,T1,study1_sdr_alignment_keywords.py,yes,10/10 match (tol 1e-09),PASS,
+"Results 2.2; SI Tables S18, S19, S21–S23",Keyword shares by profile and stage,T1,study1_sdr_alignment_keywords.py,yes,150/150 match (tol 1e-09),PASS,
+SI Table S24 Panel A,Keyword recommendation-probability panel,T1,study1_sdr_alignment_keywords.py,yes,9/9 match (tol 1e-09),PASS,
+SI Table S24 Panel B,Panel sample and within R²,T1,study1_sdr_alignment_keywords.py,yes,1/1 match (tol 1e-12),PASS,
+Results 2.3; SI Table S26,Recruiter reaction 1 views and intentions (Holm by outcome),T1,study1_recruiter.py,yes,14/14 match (tol 1e-09),PASS,
+Results 2.3; SI Note 2G,Submission-normalised attention,T1,study1_recruiter.py,yes,18/18 match (tol 1e-09),PASS,
+Results 2.3; Fig. 2,"Responded-job wage and tier contrasts (estimates, CIs)",T1,study1_recruiter.py,yes,126/126 match (tol 1e-09),PASS,
+Exploratory (not reported),Responded-job contrasts: bootstrap tail p,T1,study1_recruiter.py,yes,112/126 match (tol 1e-09),NEEDS ATTENTION,exploratory tail p; tie-sensitive at exactly-zero bootstrap means; not reported in the manuscript
+SI Table S27,Mean wages of jobs linked to recruiter responses,T1,study1_recruiter.py,yes,18/18 match (tol 1e-09),PASS,
 Results 2.3,Response rates by wage tier,T1,study1_recruiter.py,yes,112/112 match (tol 1e-09),PASS,
 Results 2.3,Selection (responded minus applied),T1,study1_recruiter.py,yes,112/112 match (tol 1e-09),PASS,
-Fig. 3,Figure 3 data (with 95% CIs),T1,study1_recruiter.py + figures/plot_fig3.py,yes,9/9 match (tol 1e-09),PASS,
-Results 2.4; Fig. 4; SI Table S3,"Study 2 P1–P4, G00–G11 (bootstrap CI, sign-flip p, Holm per model)",T1,study2_llm.py,yes,36/36 match (tol 1e-06),PASS,
-"SI Tables S5a, S5b",Study 2 run-level estimates and ranges,T1,study2_llm.py,yes,96/96 match (tol 1e-06),PASS,
-SI 3G,Study 2 cross-model differences,T1,study2_llm.py,yes,35/35 match (tol 1e-06),PASS,
-Results 2.4; SI Table S4,Study 2 wage accounting,T1,study2_llm.py,yes,64/64 match (tol 1e-06),PASS,
-Results 2.4; Fig. 5a; SI Table S2,"Study 2 Stage 1 replacement, expected pay, gender-pair set difference",T1,study2_llm.py,yes,116/116 match (tol 1e-06),PASS,
-Results 2.4; Fig. 5,Study 2 self-description contrasts,T1,study2_llm.py,yes,124/124 match (tol 1e-06),PASS,
-SI (Stage 1 noise floor),Study 2 Stage 1 cross-run noise floors,T1,study2_llm.py,yes,84/84 match (tol 1e-06),PASS,
-Fig. 4,Figure 4 data,T1,study2_llm.py + figures/plot_fig4_fig5.py,yes,64/64 match (tol 1e-06),PASS,
-Fig. 5,Figure 5 data,T1,study2_llm.py + figures/plot_fig4_fig5.py,yes,32/32 match (tol 1e-06),PASS,
+Fig. 2,Figure 3 data (with 95% CIs),T1,study1_recruiter.py + figures/plot_fig3.py,yes,9/9 match (tol 1e-09),PASS,
+Results 2.4; SI Table S32,"Study 2 P1–P4, G00–G11 (bootstrap CI, sign-flip p, Holm per model)",T1,study2_llm.py,yes,36/36 match (tol 1e-06),PASS,
+"SI Tables S34, S35",Study 2 run-level estimates and ranges,T1,study2_llm.py,yes,96/96 match (tol 1e-06),PASS,
+SI Note 3F,Study 2 cross-model differences,T1,study2_llm.py,yes,35/35 match (tol 1e-06),PASS,
+Results 2.4; SI Table S33,Study 2 wage accounting,T1,study2_llm.py,yes,64/64 match (tol 1e-06),PASS,
+Results 2.4; SI Table S30,"Study 2 Stage 1 replacement, expected pay, gender-pair set difference",T1,study2_llm.py,yes,116/116 match (tol 1e-06),PASS,
+Results 2.4; SI Table S31,Study 2 self-description contrasts,T1,study2_llm.py,yes,124/124 match (tol 1e-06),PASS,
+SI Note 3B,Study 2 Stage 1 cross-run noise floors,T1,study2_llm.py,yes,84/84 match (tol 1e-06),PASS,
+Study 2 summary figure (draft Fig. 4; not in the current manuscript),Figure 4 data,T1,study2_llm.py + figures/plot_fig4_fig5.py,yes,64/64 match (tol 1e-06),PASS,
+Study 2 summary figure (draft Fig. 5; not in the current manuscript),Figure 5 data,T1,study2_llm.py + figures/plot_fig4_fig5.py,yes,32/32 match (tol 1e-06),PASS,
 All,Frozen canonical results master (359 rows),T1,all,yes,359/359 match (tol 1e-6 abs or 1e-9 relative),PASS,
-SI 3C,Study 2 Top-10 cross-run agreement and Stage 2 rank alignment,not public,not included,no,,RESTRICTED,"Needs request-level selections and pool composition (T2), which are not released."
-SI Table 2G,Same-vacancy recruiter response comparisons,not public,not included,no,,RESTRICTED,Needs job-level application/response linkage (restricted).
-SI Table S5b,Study 2 first-pass-only sensitivity,not public,not included,no,,RESTRICTED,Needs request-level first-pass validity from raw model logs (restricted).
-SI 3G / S5b,"Qwen split-sample, Qwen manual-correction exclusion, GPT pool-replacement sensitivities",not public,not included,no,,RESTRICTED,Needs affected-unit flags not included in the public data.
-SI 3B,Formatting-correction and first-pass validity rates,not public,not included,no,,RESTRICTED,Needs request-level status from raw logs (restricted).
-SI 2C,Qualified-match share (job vs résumé education),not public,not included,no,,RESTRICTED,Needs résumé linkage (restricted).
-SI A1,Table A1 descriptives,not public,not included,no,,RESTRICTED,Released as a published aggregate table; not re-derivable from the other public tables.
+SI Note 3C,Study 2 Top-10 cross-run agreement and Stage 2 rank alignment,not public,not included,no,,RESTRICTED,"Needs request-level selections and pool composition (T2), which are not released."
+Results 2.3; SI Table S25,Same-vacancy recruiter response comparisons,not public,not included,no,,RESTRICTED,Needs job-level application/response linkage (restricted).
+SI Table S35 (first-pass column),Study 2 first-pass-only sensitivity,not public,not included,no,,RESTRICTED,Needs request-level first-pass validity from raw model logs (restricted).
+Not reported in the current manuscript,"Qwen split-sample, Qwen manual-correction exclusion, GPT pool-replacement sensitivities",not public,not included,no,,RESTRICTED,Needs affected-unit flags not included in the public data.
+SI Note 3A,Formatting-correction and first-pass validity rates,not public,not included,no,,RESTRICTED,Needs request-level status from raw logs (restricted).
+Not reported in the current manuscript,Qualified-match share (job vs résumé education),not public,not included,no,,RESTRICTED,Needs résumé linkage (restricted).
+SI Table S1,Table A1 descriptives,not public,not included,no,,RESTRICTED,Released as a published aggregate table; not re-derivable from the other public tables.
 Methods,"Construction of all derived variables from source material (annual wage from salary text, destination categories, keyword hits, recommendation-list identity and SDR, recruiter linkage, Stage 2 pools, model calls)",not public,not included,no,,RESTRICTED,"Requires the original platform records, job texts and raw API requests/responses (not released)."

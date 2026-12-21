@@ -1,10 +1,10 @@
 # Data Availability and Code Availability statements
 
-Repository: [GitHub URL — added at release]. An archived version with a DOI will be added after review; until then cite the GitHub repository and commit.
+Repository: https://github.com/ZiyuWang13/who-fits-where-replication. An archived version with a DOI will be added after review; until then cite the GitHub repository and commit.
 
 ## Data availability
 
-The aggregated analytical datasets supporting the findings of this study are publicly available at [GitHub URL] under a CC BY 4.0 licence. They consist of origin-block-, cell- and profile-level aggregates for both studies:
+The aggregated analytical datasets supporting the findings of this study are publicly available at https://github.com/ZiyuWang13/who-fits-where-replication under a CC BY 4.0 licence. They consist of origin-block-, cell- and profile-level aggregates for both studies:
 - Study 1: advertised-wage sufficient statistics by origin block, observation stage and profile, including by destination occupation category and job-characteristic level; recommendation-set difference rates; occupational-alignment shares; keyword counts; recruiter-engagement counts and metrics.
 - Study 2: per-request mean wages of selected vacancies, wage-accounting components, Stage 1 occupation selections and derived measures for the four language models.
 
@@ -22,10 +22,10 @@ They contain third-party content and identifiers. Enquiries about access to thes
 
 ## Code availability
 
-The code that reproduces the reported analyses from the public aggregated datasets is available at [GitHub URL] under the MIT licence. It covers:
+The code that reproduces the reported analyses from the public aggregated datasets is available at https://github.com/ZiyuWang13/who-fits-where-replication under the MIT licence. It covers:
 - the estimators and the bootstrap, permutation and sign-flip procedures;
 - the Holm adjustments;
-- the scripts that produce Figures 2–5 and the main-text and Supplementary tables listed in the repository documentation.
+- the scripts that produce Figures 1 and 2 and the main-text and Supplementary tables listed in the repository documentation.
 
 A verification script compares every output with the frozen results reported in the article.
 

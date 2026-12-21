@@ -76,11 +76,15 @@ def main():
     compare("fig5_data", f5, pd.DataFrame(rows), ["figure", "model", "contrast", "run"], ["estimate", "ci_low", "ci_high"], tol=1e-6)
     # ---------------- Study 1
     compare("study1_f1_wage_contrasts", ref("study1_f1_wage_contrasts"), r1("f1_wage_contrasts"), ["specification", "contrast"], ["estimate", "se", "ci_low", "ci_high", "p", "p_holm_f1", "n_obs", "clusters", "r_squared"], rel=True)
+    compare("study1_f1_direct_gender_gaps", ref("study1_f1_direct_gender_gaps"), r1("f1_direct_gender_gaps"), ["contrast"], ["estimate", "se", "ci_low", "ci_high", "p", "p_holm_exploratory", "n_obs", "clusters"], rel=True,
+            note="Table 2 exploratory rows; Holm within the two contrasts")
     compare("study1_f1_two_batch_exploratory", ref("study1_f1_two_batch_exploratory"), r1("f1_two_batch_exploratory"), ["batch", "contrast"], ["estimate", "se", "ci_low", "ci_high", "p", "n_obs"], rel=True)
     for sh, nm, keys in [("F2_pooled", "f2", ["contrast"]), ("All_15_pairs", "all15", ["stage", "pair"]), ("Transitions", "transitions", ["set", "from_stage", "to_stage", "contrast"]),
                          ("Omnibus_pooled", "omnibus_pooled", ["statistic"]), ("Omnibus_stage", "omnibus_stage", ["stage"])]:
         fr = ref(f"study1_sdr_{sh}")
         compare(f"study1_sdr_{nm}", fr, r1(f"sdr_{nm}"), keys, [c for c in ["estimate", "ci_low", "ci_high", "bootstrap_p", "p_holm", "N_blocks", "observed_T", "p_plus1", "null_mean"] if c in fr.columns])
+    compare("study1_sdr_f2_common_sample", ref("study1_sdr_F2_common_sample"), r1("sdr_f2_common_sample"), ["contrast"], ["estimate", "ci_low", "ci_high", "bootstrap_p", "p_holm", "N_blocks", "block_stages"],
+            note="post hoc 522 block-stage common sample (Table 1b)")
     compare("study1_sdr_stage", pd.concat([ref("study1_sdr_Stage_contrasts"), ref("study1_sdr_Stage_pair_level")]), r1("sdr_stage"), ["kind", "stage", "contrast"], ["estimate", "ci_low", "ci_high", "bootstrap_p", "N_blocks"])
     ga = r1("destination_fe_accounting")
     compare("study1_destination_fe_accounting", ref("study1_destination_fe_accounting"), ga, ["contrast"], ["N_rows", "beta_base", "beta_full", "signed_change_base_minus_full", "base_se_CR1", "base_ci_low", "base_ci_high", "signed_change_ci_low", "signed_change_ci_high", "point_signed_share_pct"], tol=1e-7)

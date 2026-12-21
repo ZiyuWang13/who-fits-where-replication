@@ -18,6 +18,12 @@ def f1():
         r = pd.DataFrame(contrasts(b, V, G, N, F1_VECTORS, specification=spec, r_squared=r2))
         r["p_holm_f1"] = holm(r.p)                       # Holm within the seven F1 contrasts
         rows.append(r)
+        if spec == "primary":
+            # Table 2, last two rows: male-female gaps within hardworking and talented profiles from the same model
+            # (exploratory); Holm within these two contrasts only, so the F1 family of seven is unchanged
+            g = pd.DataFrame(contrasts(b, V, G, N, {"MH-FH": {1: 1, 4: 1}, "MT-FT": {1: 1, 5: 1}}, specification=spec, r_squared=r2))
+            g["p_holm_exploratory"] = holm(g.p)
+            out(g, "study1", "f1_direct_gender_gaps")
     out(pd.concat(rows, ignore_index=True), "study1", "f1_wage_contrasts")
     wb = wc.merge(data("study1/s1_blocks.csv")[["block_id", "batch"]], on="block_id")
     rows = []

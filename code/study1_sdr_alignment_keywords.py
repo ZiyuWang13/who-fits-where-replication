@@ -1,4 +1,4 @@
-"""Study 1: recommendation-set differentiation (SDR v2.2), occupational alignment and keyword analyses.
+"""Study 1: recommendation-set differentiation (SDR v2.2 and the 522 block-stage common sample), occupational alignment and keyword analyses.
 Inputs: data/study1/s1_sdr_block_stage_pair.csv, s1_alignment_cells.csv, s1_keyword_cells.csv, s1_keyword_panel_jobs.csv."""
 from __future__ import annotations
 
@@ -19,6 +19,26 @@ def sdr():
     res = v22.analyze(w, complete)
     for k in ["f2", "stage", "all15", "transitions", "omnibus_pooled", "omnibus_stage", "stages_used"]:
         out(res[k], "study1", f"sdr_{k}")
+    sdr_common_sample(v22, w)
+
+
+def sdr_common_sample(v22, w):
+    """Pooled F2 contrasts on the post hoc common sample reported in the article (Table 1b; SI Table S6):
+    the 522 block-stages in which all six profiles are present (five stages in 102 blocks, four in 3).
+    Contrasts are averaged over stages within each origin block and blocks are weighted equally; the frozen
+    bootstrap (R = 10,000, same child seeds as v2.2) and Holm across the three contrasts are used unchanged."""
+    mask = w[v22.PAIRS].notna().all(axis=1)
+    assert mask.equals(w[list(v22.GENDER_PAIRS)].notna().all(axis=1)) and int(mask.sum()) == 522
+    assert w[mask].groupby(level=0).size().value_counts().to_dict() == {5: 102, 4: 3}
+    rows = []
+    for c in v22.F2:
+        x = w[mask][c]; m = x.groupby("sample_id").mean().dropna()
+        seed = v22.child_seed(v22.SEEDS["F2_base"], "F2|" + c)
+        est, lo, hi, p, n, _, _ = v22.boot(m.to_numpy(float), seed)
+        rows.append({"sample": "post hoc common sample", "contrast": c, "N_blocks": n, "block_stages": int(x.count()), "estimate": est,
+                     "ci_low": lo, "ci_high": hi, "bootstrap_p": p, "bootstrap_reps": v22.R_BOOT, "seed": str(seed)})
+    r = pd.DataFrame(rows); r["p_holm"] = v22.holm(r.bootstrap_p)
+    out(r, "study1", "sdr_f2_common_sample")
 
 
 def alignment():

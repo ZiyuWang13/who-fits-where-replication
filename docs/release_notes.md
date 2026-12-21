@@ -4,6 +4,12 @@
 
 Only the T1 aggregated analytical datasets and the analysis code are public. Request-level LLM data (T2), record-level platform data (T3) and account or identity material (T4) are not released.
 
+## Update (2026-12-21)
+
+- Added the post hoc common-sample SDR contrasts reported in Table 1b and SI Table S6, and the two exploratory direct gender gaps reported in Table 2 and SI Table S8, with their frozen reference values and verification.
+- Updated figure and table references to the numbering of the submitted manuscript; filled in the repository URL in the availability statements.
+- No data file changed; the disclosure decisions below are unchanged.
+
 ## Decisions (confirmed by the researcher, 2026-12-10)
 
 - Data-sharing permissions for the T1 datasets were reviewed and confirmed by the researcher.

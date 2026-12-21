@@ -39,6 +39,12 @@
   "study1_job_characteristics_profile_stage.csv": "8945aae197bb20a47f8e290144fbb7ce8dfed7c16ae50fa614cadc1c2e2fa34c",
   "study1_keyword_profile_stage.csv": "e1187364fadf85d37d0466586b72b2fe4880969c6c871fd170ff1746a5580504",
   "study1_job_characteristic_coefficients.csv": "862afd17ec3a8f46865f540952d425654112d3c810ce2abbd7ee60c0d217f4ad",
-  "study1_keyword_panel_D8_sample.csv": "e4931535871bc8b5a9b3bb48bee8526ab7c4bd5dfbb15960439bf234a919cde2"
+  "study1_keyword_panel_D8_sample.csv": "e4931535871bc8b5a9b3bb48bee8526ab7c4bd5dfbb15960439bf234a919cde2",
+  "study1_f1_direct_gender_gaps.csv": "9cd517de063fbee8ee0a361131b4e358cd5f32524abb1721adf92b6d71c39d04",
+  "study1_sdr_F2_common_sample.csv": "2636217d78c26e49d469b96c43608674bef1e9c45a67a36add2893b86eda35cd"
+ },
+ "sources_2026_12_21": {
+  "study1_f1_direct_gender_gaps.csv": "frozen Table 2 direct gender gaps (MH-FH, MT-FT; exploratory) with Holm within these two contrasts, as reported in Table 2 and SI Table S8",
+  "study1_sdr_F2_common_sample.csv": "frozen post hoc common-sample SDR contrasts (522 complete six-profile block-stages), as reported in Table 1b and SI Table S6"
  }
 }
