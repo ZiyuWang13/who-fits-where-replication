@@ -1,12 +1,11 @@
 # Replication package: aggregated analytical data and code
 
 This repository contains:
-- the public **aggregated analytical datasets (T1)** for Study 1 (recommendation audit on an online recruitment platform) and Study 2 (controlled LLM experiment);
+- the public **aggregated analytical datasets ** for Study 1 (recommendation audit on an online recruitment platform) and Study 2 (controlled LLM experiment);
 - the code that reproduces, from these datasets, the main-text results and every Supplementary Information analysis listed as reproducible in `docs/analysis_availability.csv`.
 
 All inference resamples the **105 matched origin blocks**. Every reported estimate, bootstrap confidence interval, permutation or sign-flip p-value and Holm adjustment can therefore be recomputed exactly from block- or cell-level aggregates. No job-level record, job-advertisement text, company, URL, résumé, profile identity, recruiter identity or LLM prompt/response is included.
 
-**What this package does not do.** It cannot rebuild the analytical variables from source material. The data-collection pipeline, the model queries and the construction of derived variables require restricted records that are not released (see "Reproducibility limits").
 
 ## Repository structure
 
@@ -146,36 +145,4 @@ The 14 differing p-values are tie-sensitive: many block contrasts are exactly ze
 
 The largest differences elsewhere are floating-point (≤ 3.5 × 10⁻⁹ for coefficients in RMB). `docs/analysis_availability.csv` lists every analysis with its result.
 
-## Reproducibility limits
 
-The following are **not** reproducible from this package. They require restricted data, which are described in the Data Availability statement:
-- Study 2 Top-10 cross-run agreement and Stage 2 rank alignment (request-level selections and pool composition);
-- same-vacancy recruiter comparisons (SI Table S25);
-- Study 2 first-pass-only and formatting-rate analyses;
-- model-specific sensitivity checks (Qwen split-sample and manual-correction exclusion; GPT pool replacement);
-- the qualified-match share;
-- constructing any analytical variable from source material.
-
-SI Table S1 is included as published.
-
-The released code starts from the aggregated analytical data. It does not contain:
-- the data-collection procedures on the recruitment platform;
-- the LLM querying code;
-- the classification and keyword pipelines.
-
-**The equivalence of the cell-level computations with the original row-level analyses has been verified numerically, not assumed.** The OLS/CR1 regressions use cell sufficient statistics, which is exact because every regressor is constant within a cell (see `code/common.py`).
-
-## Provenance
-
-- `code/frozen_functions/` holds functions copied verbatim from the frozen analysis scripts. The header of each file gives the SHA-256 of its source script.
-- The study scripts call these functions unchanged. Only data loading was rewritten, so that the scripts read the public tables instead of internal files.
-- `figures/plot_fig4_fig5.py` is the frozen figure script with paths changed. One check was dropped: an archive gate flag that cannot be re-run from public data.
-- `figures/plot_fig2.py` contains the plotting block of the frozen Figure 2 build script, copied verbatim. Only its data loading was replaced: the original re-derived the inputs from restricted files, while this version reads the verified public results. The numbers it plots are verified in `results/verification/` (`fig2a`, `fig2b_table5`, `fig2c_table6`).
-- `reference/` contains frozen values copied without recomputation. Only identifiers were recoded, and columns holding internal paths or drafting notes were dropped (`reference/REFERENCE_MANIFEST.json`).
-
-## Licence, citation and contact
-
-- **Code:** MIT licence (`LICENSE`), copyright (c) 2026 Ziyu Wang.
-- **Data:** CC BY 4.0 (`data/LICENSE-DATA.md`).
-- **Citation:** please cite the associated article and this repository (`CITATION.cff`). A DOI-archived version will be added later.
-- **Restricted-data access enquiries:** Ziyu Wang (ziyu.wang.6@warwick.ac.uk). Enquiries receive a response within seven calendar days; this is a response target, not a guarantee of access. Any access is subject to data-provider permissions and approval; see `docs/availability_statements.md`.
